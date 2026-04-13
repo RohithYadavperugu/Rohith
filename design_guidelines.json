@@ -1,0 +1,123 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Jewel & Luxury - adapted for Premium Bakery)",
+  "emotional_tone": "Warm, appetizing, highly tactile, cinematic, trustworthy",
+  "colors": {
+    "background": {
+      "default": "#0A0604",
+      "paper": "#140D0A",
+      "elevated": "#1C130E"
+    },
+    "text": {
+      "primary": "#FDF8F5",
+      "secondary": "#D1C7C0",
+      "muted": "#8B7D74"
+    },
+    "brand": {
+      "primary": "#C5832B",
+      "primary_hover": "#D49A47",
+      "accent": "#8A3A19",
+      "accent_hover": "#A64B2A"
+    },
+    "border": {
+      "default": "#2A1C14",
+      "focus": "#C5832B"
+    },
+    "status": {
+      "success": "#3D5A40",
+      "warning": "#C5832B",
+      "error": "#7A2B2B",
+      "info": "#2B4C7E"
+    }
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Playfair Display, serif",
+      "body": "Manrope, sans-serif"
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-light",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight",
+      "h3": "text-xl sm:text-2xl",
+      "h4": "text-lg sm:text-xl",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm",
+      "overline": "text-xs uppercase tracking-[0.2em]"
+    },
+    "rules": [
+      "Use Playfair Display for all major headings to evoke elegance and culinary tradition.",
+      "Never use Inter, Roboto, or generic sans for headings.",
+      "Body text must use Manrope with loose line height for reading comfort.",
+      "Always explicitly set text color on hover (e.g., hover:text-white)."
+    ]
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous Spacing Philosophy. High negative space to make food photography pop.",
+    "spacing_scale": ["p-4", "p-6", "p-8", "p-12", "p-16", "p-24"],
+    "grid_modes": {
+      "consumer_facing": "Bento Grid Protocol: Asymmetrical grids (grid-cols-1 md:grid-cols-8 lg:grid-cols-12) with gap-8 to gap-12.",
+      "admin_dashboard": "Control Room Grid: Dense, data-heavy grid (grid-cols-1 md:grid-cols-3 lg:grid-cols-4) with gap-4 or gap-6."
+    },
+    "rules": [
+      "Mobile-first always.",
+      "Containers with borders must have internal padding (p-6 or p-8) to prevent text collision.",
+      "If elements have an icon on the left, apply optical alignment with extra padding on the right."
+    ]
+  },
+  "surface_strategies": {
+    "header_nav": "Crystal Glassmorphism: backdrop-blur-xl bg-[#0A0604]/70 border-b border-[#2A1C14]. Never fully transparent.",
+    "cards_consumer": "Flat Solid: bg-[#140D0A] with 1px border border-[#2A1C14]. On hover, slight lift (-translate-y-1) and shadow-lg.",
+    "cards_admin": "Tactile Neumorphism: Flat background matching parent, sharp 1px border, high contrast text.",
+    "buttons": "Primary buttons must be #C5832B. Ensure minimum 3:1 contrast ratio against text."
+  },
+  "components_instructions": {
+    "shadcn_ui": "Use Shadcn components for complex logic (Calendar, Dialog, DropdownMenu, Select) but strip out generic Vercel styling. Apply #140D0A backgrounds and #2A1C14 borders.",
+    "forms": "Never use native inputs. Use Shadcn forms heavily customized to match the dark espresso theme.",
+    "charts": "Use Recharts/Shadcn charts for Admin Dashboard analytics with custom tooltips matching the dark theme.",
+    "marquee": "Use react-fast-marquee for an 'Editorial Ribbon' of categories across the screen. Slow, smooth drift. Font: Playfair Display, color: #D1C7C0."
+  },
+  "motion_and_interactions": {
+    "hover_states": "All interactive elements must have visible hover states. Hover color must be a lighter hue of active state.",
+    "transitions": "Use specific properties (e.g., transition: transform 0.2s ease, opacity 0.2s ease). Do not use 'all'.",
+    "accessibility": "Respect prefers-reduced-motion. Add aria-hidden='true' to decorative icons.",
+    "page_load": "Subtle, staggered fade-in animations for product grids to feel high-end."
+  },
+  "image_urls": {
+    "hero_banner": {
+      "url": "https://images.unsplash.com/photo-1721324186594-9807423c4d95?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwzfHxiYWtlcnklMjBkYXJrfGVufDB8fHx8MTc3NjA3MTM4NHww&ixlib=rb-4.1.0&q=85",
+      "description": "Rich dark moody chocolate cake, used for the main hero section background to set an instant appetizing mood.",
+      "category": "hero"
+    },
+    "category_puffs_snacks": {
+      "url": "https://images.unsplash.com/photo-1551529563-9dd66d188764?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwzfHxwYXN0cnklMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzYwNzEzODR8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Pile of pastries on dark board",
+      "category": "category"
+    },
+    "category_cakes": {
+      "url": "https://images.unsplash.com/photo-1655411880489-2f0d18785863?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxjaG9jb2xhdGUlMjBjYWtlJTIwZGFyayUyMG1vb2R5fGVufDB8fHx8MTc3NjA3MTM3MHww&ixlib=rb-4.1.0&q=85",
+      "description": "Chocolate cake with frosting",
+      "category": "category"
+    },
+    "category_baked_goods": {
+      "url": "https://images.unsplash.com/photo-1628809643534-b3d1faffe8d2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxwYXN0cnklMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzYwNzEzODR8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Sliced bread on black textile",
+      "category": "category"
+    },
+    "category_ice_cream": {
+      "url": "https://images.unsplash.com/photo-1707553851664-5985b32734c0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwxfHxpY2UlMjBjcmVhbSUyMGRhcmt8ZW58MHx8fHwxNzc2MDcxMzg0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Ice cream on dark chocolate",
+      "category": "category"
+    },
+    "category_cool_drinks": {
+      "url": "https://images.unsplash.com/photo-1690921822670-5929218ab41d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwyfHxkcmluayUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3NjA3MTM4NHww&ixlib=rb-4.1.0&q=85",
+      "description": "Glass with ice",
+      "category": "category"
+    },
+    "abstract_accent": {
+      "url": "https://images.unsplash.com/photo-1650134973700-6657a2f6ac4b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwyfHxiYWtlcnklMjBkYXJrfGVufDB8fHx8MTc3NjA3MTM4NHww&ixlib=rb-4.1.0&q=85",
+      "description": "Stack of macaroons. Good for about us or promotional banner sections.",
+      "category": "accent"
+    }
+  },
+  "testing_attributes": "All interactive and key informational elements MUST include a data-testid attribute to facilitate robust automated testing. Use kebab-case and role-based naming."
+}
